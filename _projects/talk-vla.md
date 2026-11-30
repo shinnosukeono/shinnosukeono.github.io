@@ -2,7 +2,7 @@
 layout: page
 title: vision-language-action models for humanoid control
 description: graduate coursework tutorial, July 2025
-importance: 3
+importance: 4
 category: talks
 ---
 

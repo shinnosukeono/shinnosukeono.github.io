@@ -2,7 +2,7 @@
 layout: page
 title: "JPharmatron & JPharmaBench"
 description: 25th LLM-jp seminar, January 2026
-importance: 1
+importance: 2
 category: talks
 ---
 

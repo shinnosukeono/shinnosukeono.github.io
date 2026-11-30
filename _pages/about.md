@@ -54,6 +54,8 @@ with, and to help our society adapt to them.** I am working on foundation models
   [arXiv2025](https://arxiv.org/abs/2509.25032) introduces a large-scale hierarchical mobile
   manipulation dataset for VLA models.
 - **Societal perspective**: How can we oversee the evolution of almost superhuman AI systems?
-  Work coming soon!
+  [alphaXiv2026](https://www.alphaxiv.org/abs/2611.paper-machine) builds an observatory of
+  more than 140,000 papers from 11 AI conferences to monitor how AI research is produced,
+  presented, and evaluated as AI takes on more of it.
 
 I am always happy to chat about research. Reach out!
