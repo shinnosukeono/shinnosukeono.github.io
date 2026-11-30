@@ -2,7 +2,7 @@
 layout: page
 title: how do language models memorize knowledge?
 description: lab visit by Matsue-Minami High School, October 2025
-importance: 2
+importance: 3
 category: talks
 ---
 
