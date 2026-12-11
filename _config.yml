@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Shinnosuke
 middle_name:
 last_name: Ono
-email: ono-shinnosuke637@g.ecc.u-tokyo.ac.jp
+email: shinnosukeono0409@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Master's student at the University of Tokyo. I work on reinforcement learning from
   human feedback and the reliability of learned reward models.
