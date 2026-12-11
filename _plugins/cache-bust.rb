@@ -39,11 +39,15 @@ module Jekyll
     end
 
     def bust_file_cache(file_name)
+      return bust_css_cache(file_name) if file_name.end_with?('.css')
       CacheDigester.new(file_name: file_name, directory: nil).digest!
     end
 
+    # The deploy workflow runs PurgeCSS, which rewrites every CSS file based on
+    # the built HTML. A hash of the source files misses those changes, so CSS
+    # is versioned by build time instead.
     def bust_css_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+      [file_name, '?', @context.registers[:site].time.to_i].join
     end
   end
 end
