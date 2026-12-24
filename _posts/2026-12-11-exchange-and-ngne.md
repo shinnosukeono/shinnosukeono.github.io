@@ -2,7 +2,8 @@
 layout: post
 title: "交換留学の不採択からNTUでの研究滞在まで"
 date: 2026-12-11
-description: ""
+description: "東大の修士学生が、交換留学に不採択となった後、シンガポールの南洋理工大学 (NTU) にvisiting research studentとして半年間滞在するまでの経緯と、費用・奨学金・準備の反省点をまとめました。"
+lang: ja
 tags: []
 categories: ["留学"]
 published: true
